@@ -48,6 +48,31 @@ See full version history on
 
 To browse the API documentation, click [here](https://nicks.guru/commons/commons-swagger-starter/apidocs).
 
+### Usage Examples
+
+Copy-paste-ready boilerplate for the classes of this module, one page per class (docs mirror the package structure,
+so `guru.nicks.commons.swagger.OpenApiAuth` lives at `docs/guru/nicks/commons/swagger/OpenApiAuth.md`).
+
+#### `guru.nicks.commons.swagger` — annotations
+
+| Class | Purpose |
+|---|---|
+| [OpenApiAuth](docs/guru/nicks/commons/swagger/OpenApiAuth.md) | Class-level annotation exposing all four auto-configured security schemes to Swagger UI |
+| [OpenApiPageable](docs/guru/nicks/commons/swagger/OpenApiPageable.md) | Documents `page` / `size` / `sort` query parameters injected by Spring Data `Pageable` |
+| [OpenApiResponse](docs/guru/nicks/commons/swagger/OpenApiResponse.md) | Ready-made `@ApiResponse` annotations for common HTTP status codes (incl. `BusinessExceptionDto` errors) |
+
+#### `guru.nicks.commons.swagger.config` — auto-configuration
+
+| Class | Purpose |
+|---|---|
+| [CommonsSwaggerAutoConfiguration](docs/guru/nicks/commons/swagger/config/CommonsSwaggerAutoConfiguration.md) | Registers the `OpenAPI` bean: four security schemes, API info, hidden principal arguments |
+
+#### `guru.nicks.commons.swagger.domain` — properties
+
+| Class | Purpose |
+|---|---|
+| [SwaggerProperties](docs/guru/nicks/commons/swagger/domain/SwaggerProperties.md) | `swagger.*` properties: OAuth flow URLs/scopes, API title, description, contact, license |
+
 ## AI Tip
 
 Grab a 10% discount on **GLM Coding Plan**.
