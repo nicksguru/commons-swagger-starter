@@ -34,6 +34,9 @@ import static guru.nicks.commons.validation.dsl.ValiDsl.checkNotNull;
 /**
  * OpenAPIv3 config. Creates beans if the official Springfox enabler flag ({@code springdoc.api-docs.enabled}) is on.
  * Beans created here merely add something to Swagger pages: authentication types and API title.
+ * <p>
+ * WARNING: when this configuration is active, Swagger UI and {@code /v3/api-docs} expose the application's internal
+ * API surface - make sure to set {@code springdoc.api-docs.enabled=false} in production.
  */
 @ConditionalOnProperty(value = "springdoc.api-docs.enabled", havingValue = "true")
 @AutoConfiguration
