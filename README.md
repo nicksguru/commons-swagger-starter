@@ -29,7 +29,7 @@ See full version history on
             <groupId>guru.nicks.commons</groupId>
             <artifactId>bom</artifactId>
             <!-- 400.* for Sprint Boot 4; 300.* for Spring Boot 3 -->
-            <version>400.261214.1</version>
+            <version>400.261216.0</version>
             <type>pom</type>
             <scope>import</scope>
         </dependency>
@@ -72,6 +72,13 @@ so `guru.nicks.commons.swagger.OpenApiAuth` lives at `docs/guru/nicks/commons/sw
 | Class                                                                            | Purpose                                                                                  |
 |----------------------------------------------------------------------------------|------------------------------------------------------------------------------------------|
 | [SwaggerProperties](docs/guru/nicks/commons/swagger/domain/SwaggerProperties.md) | `swagger.*` properties: OAuth flow URLs/scopes, API title, description, contact, license |
+
+## Production Warning
+
+The autoconfiguration activates whenever `springdoc.api-docs.enabled=true` (the SpringDoc default). The OpenAPI bean,
+Swagger UI and `/v3/api-docs` expose the application's internal API surface, so make sure to set
+`springdoc.api-docs.enabled=false` in production (e.g. in a prod-only properties profile), or gate the whole starter
+behind a non-prod Maven profile / Maven scope.
 
 ## AI Tip
 
